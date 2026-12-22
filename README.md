@@ -2,6 +2,10 @@
 
 Aplicação web para gerenciamento de memórias e pensamentos, desenvolvida com JavaScript e operações CRUD por meio de requisições HTTP.
 
+## Visão geral
+
+<img src="./assets/imagens/memoteca.png" alt="Captura de tela completa da aplicação Memoteca" width="100%">
+
 ## Funcionalidades
 
 - Cadastro de pensamentos.
